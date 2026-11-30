@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="150">
-      <img src="https://github.com/Jamtoal/Jamtoal/blob/main/afdian-Yazi.jpg" width="150">
+      <img src="https://github.com/Jamtoal/Jamtoal/blob/main/afdian-Yazi.jpg" width="200">
     </td>
     <td>
       <h2>Hi, I'm Jamtoal !</h2>
